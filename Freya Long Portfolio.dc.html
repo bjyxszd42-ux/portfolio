@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fei (Freya) Long — Professional E-Portfolio</title>
+<meta name="description" content="Professional e-portfolio of Fei (Freya) Long: Product Development internship at Vectornate USA, behavioral story bank, and a strategic one-year career plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:#fef6f6;color:#23202b;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+  *{box-sizing:border-box;}
+  a{color:#8c6f67;}
+  a:hover{color:#1e1b28;}
+  @media print{
+    [data-noprint]{display:none !important;}
+    body{background:#fff;}
+    section{page-break-inside:avoid;}
+  }
+</style>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#1e1b28"></rect><text x="50" y="50" fill="#f7d7cf" font-family="Georgia,serif" font-size="26" text-anchor="middle" dominant-baseline="central">FL</text></svg></template>
+</helmet>
+
+<div style="background:#fef6f6;color:#23202b;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.62;">
+
+  <header style="background:#1e1b28;color:#fff;padding:0;">
+    <div style="max-width:1120px;margin:0 auto;padding:88px 40px 72px;display:grid;grid-template-columns:1fr 200px;gap:56px;align-items:end;">
+      <div>
+        <p style="margin:0 0 28px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:#ac968f;">Professional E-Portfolio</p>
+        <h1 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:76px;line-height:1.02;letter-spacing:-.02em;margin:0 0 22px;color:#fff;">Fei <span style="color:#f7d7cf;">(Freya)</span> Long</h1>
+        <p style="margin:0 0 34px;font-size:18px;line-height:1.5;color:#e5cfc9;max-width:46ch;">Product Development Assistant, Intern · Vectornate USA<br>M.S. Applied Analytics, Columbia University</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px 26px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.02em;color:#d9c2bc;padding-top:24px;border-top:1px solid rgba(247,215,207,.28);">
+          <span>New York, NY</span>
+          <span>(814) 777-6930</span>
+          <a href="mailto:freyalong317@gmail.com" style="color:#f7d7cf;text-decoration:none;border-bottom:1px solid rgba(247,215,207,.4);">freyalong317@gmail.com</a>
+          <a href="https://www.linkedin.com/in/fei-long-11605b1b0" target="_blank" rel="noopener" style="color:#f7d7cf;text-decoration:none;border-bottom:1px solid rgba(247,215,207,.4);">linkedin.com/in/fei-long</a>
+        </div>
+      </div>
+      <div style="width:200px;height:240px;border:1px solid rgba(247,215,207,.35);overflow:hidden;">
+        <img src="images/headshot.jpg" alt="Fei (Freya) Long" style="width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block;">
+      </div>
+    </div>
+    <div style="height:6px;background:#f7d7cf;"></div>
+  </header>
+
+  <nav data-noprint style="position:sticky;top:0;z-index:30;background:rgba(254,246,246,.94);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid #eddfda;">
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:40px;">
+      <a data-nav href="#showcase" style="display:flex;gap:10px;align-items:baseline;padding:16px 0;text-decoration:none;border-bottom:2px solid transparent;"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ac968f;">01</span><span style="font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7a6a66;">Mastery &amp; Legacy Project</span></a>
+      <a data-nav href="#stories" style="display:flex;gap:10px;align-items:baseline;padding:16px 0;text-decoration:none;border-bottom:2px solid transparent;"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ac968f;">02</span><span style="font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7a6a66;">Story Bank</span></a>
+      <a data-nav href="#plan" style="display:flex;gap:10px;align-items:baseline;padding:16px 0;text-decoration:none;border-bottom:2px solid transparent;"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ac968f;">03</span><span style="font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7a6a66;">One-Year Career Plan</span></a>
+      <a href="#contents" style="padding:16px 0;text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ac968f;" style-hover="color:#1e1b28;">Index</a>
+      <button onClick="{{ print }}" style="margin-left:auto;appearance:none;background:transparent;cursor:pointer;border:1px solid #eddfda;padding:8px 16px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7a6a66;" style-hover="background:#f7d7cf;color:#1e1b28;border-color:#ac968f;">Save as PDF</button>
+    </div>
+  </nav>
+
+  <section id="contents" style="padding:72px 0 64px;border-bottom:1px solid #eddfda;">
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:180px 1fr;gap:56px;">
+      <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#8c6f67;">Index</p>
+      <div style="display:grid;gap:0;">
+        <a href="#showcase" style="display:grid;grid-template-columns:44px 1fr auto;gap:20px;align-items:baseline;padding:16px 0;border-top:2px solid #1e1b28;text-decoration:none;color:#1e1b28;" style-hover="background:#f7d7cf;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:#ac968f;">01</span>
+          <span style="font-family:Newsreader,Georgia,serif;font-size:25px;line-height:1.2;">Mastery &amp; Legacy Project Showcase</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7a6a66;">3 projects</span>
+        </a>
+        <div style="display:grid;gap:0;padding-left:64px;">
+          <a href="#project-01" style="display:grid;grid-template-columns:70px 1fr;gap:16px;padding:11px 0;border-top:1px solid #eddfda;text-decoration:none;font-size:15.5px;color:#7a6a66;" style-hover="color:#1e1b28;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#ac968f;">Proj 01</span>
+            <span>AI-Powered Container-Loading Simulator</span>
+          </a>
+          <a href="#project-02" style="display:grid;grid-template-columns:70px 1fr;gap:16px;padding:11px 0;border-top:1px solid #eddfda;text-decoration:none;font-size:15.5px;color:#7a6a66;" style-hover="color:#1e1b28;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#ac968f;">Proj 02</span>
+            <span>RAG-Based Internal AI Knowledge Base</span>
+          </a>
+          <a href="#project-03" style="display:grid;grid-template-columns:70px 1fr;gap:16px;padding:11px 0;border-top:1px solid #eddfda;text-decoration:none;font-size:15.5px;color:#7a6a66;" style-hover="color:#1e1b28;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#ac968f;">Proj 03</span>
+            <span>Supporting Work — Pricing, Robotics Research, AI Enablement</span>
+          </a>
+        </div>
+        <a href="#stories" style="display:grid;grid-template-columns:44px 1fr auto;gap:20px;align-items:baseline;padding:16px 0;margin-top:26px;border-top:2px solid #1e1b28;text-decoration:none;color:#1e1b28;" style-hover="background:#f7d7cf;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:#ac968f;">02</span>
+          <span style="font-family:Newsreader,Georgia,serif;font-size:25px;line-height:1.2;">Behavioral Agility &amp; Resilience Story Bank</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7a6a66;">5 STAR stories</span>
+        </a>
+        <a href="#plan" style="display:grid;grid-template-columns:44px 1fr auto;gap:20px;align-items:baseline;padding:16px 0;margin-top:26px;border-top:2px solid #1e1b28;border-bottom:1px solid #eddfda;text-decoration:none;color:#1e1b28;" style-hover="background:#f7d7cf;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:#ac968f;">03</span>
+          <span style="font-family:Newsreader,Georgia,serif;font-size:25px;line-height:1.2;">Strategic One-Year Career Plan</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7a6a66;">3 experiments</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase" style="padding:104px 0 96px;">
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;">
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;margin-bottom:72px;">
+        <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#8c6f67;">Section One</p>
+        <div>
+          <h2 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:46px;line-height:1.1;letter-spacing:-.015em;margin:0 0 20px;color:#1e1b28;">Mastery &amp; Legacy Project Showcase</h2>
+          <p style="margin:0;font-size:19px;line-height:1.55;color:#7a6a66;max-width:68ch;text-wrap:pretty;">A legacy project is one that keeps working after you leave. During my Product Development internship at Vectornate USA, I built two AI tools that replaced manual, tribal-knowledge processes with systems the team still runs today — plus the documentation that lets anyone use them without me.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:baseline;gap:18px;padding:14px 20px;background:#1e1b28;">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ac968f;">Project</span>
+        <span style="font-family:Newsreader,Georgia,serif;font-size:26px;line-height:1;color:#f7d7cf;">01</span>
+        <span id="project-01" style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e5cfc9;scroll-margin-top:80px;">Primary Case Study</span>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;padding:24px 0 20px;border-bottom:2px solid #1e1b28;margin-bottom:0;">
+        <div>
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:34px;line-height:1.15;margin:0 0 8px;color:#1e1b28;">AI-Powered Container-Loading Simulator</h3>
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#7a6a66;">Vectornate USA · Princeton, NJ · Product Development Assistant, Intern · March 2026 – Present</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:34px 0;border-bottom:1px solid #eddfda;">
+        <h4 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">The Problem</h4>
+        <div style="max-width:74ch;">
+          <p style="margin:0 0 16px;text-wrap:pretty;">Vectornate ships bulky disinfection and medical equipment across international lanes, where every unused cubic inch of a container is money left on the table. Load planning was manual: a coordinator worked through carton dimensions, weights, and stacking constraints by hand and in spreadsheets, taking roughly <strong>two hours per plan</strong>.</p>
+          <p style="margin:0;text-wrap:pretty;">The process was slow, hard to revise when an order changed, and dependent on the judgment of whoever had done it longest — meaning the knowledge lived in people, not in a system.</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:34px 0;border-bottom:1px solid #eddfda;">
+        <h4 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">The Goal</h4>
+        <div style="max-width:74ch;">
+          <p style="margin:0 0 16px;text-wrap:pretty;">Turn container load planning into something that takes seconds instead of hours, produces a <em>better</em> plan rather than merely a faster one, and can be run by any member of the team without specialist knowledge.</p>
+          <p style="margin:0;text-wrap:pretty;">Success meant three things: measurable gains in space utilization, a meaningful cut in the time spent recording and re-recording load data, and voluntary adoption by the people who owned the old process.</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:34px 0;border-bottom:1px solid #eddfda;">
+        <h4 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">My Role &amp; Actions</h4>
+        <ul style="margin:0;padding-left:0;list-style:none;display:grid;gap:14px;max-width:74ch;">
+          <li style="padding-left:22px;border-left:1px solid #eddfda;text-wrap:pretty;"><strong>Mapped the existing workflow</strong> end to end with the team that ran it, documenting the real constraints — carton dimensions, weight limits, stacking rules, and the exceptions people applied from memory.</li>
+          <li style="padding-left:22px;border-left:1px solid #eddfda;text-wrap:pretty;"><strong>Designed and built a Claude-powered simulator</strong> that ingests order and carton data and returns an optimized loading plan, including placement logic and space-utilization output.</li>
+          <li style="padding-left:22px;border-left:1px solid #eddfda;text-wrap:pretty;"><strong>Validated the output against historical loads</strong> before proposing rollout, so the recommendation rested on evidence rather than on the novelty of the tool.</li>
+          <li style="padding-left:22px;border-left:1px solid #eddfda;text-wrap:pretty;"><strong>Ran adoption directly</strong> — walked the team through the tool on live orders, collected friction points, and iterated on the interface and output format until it fit how they actually work.</li>
+          <li style="padding-left:22px;border-left:1px solid #eddfda;text-wrap:pretty;"><strong>Wrote an internal AI handbook</strong> covering the simulator and broader AI workflows, so the capability transfers to colleagues and future hires instead of leaving with me.</li>
+        </ul>
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:34px 0 44px;">
+        <h4 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">The Impact</h4>
+        <ul style="margin:0;padding:26px 30px;list-style:none;display:grid;gap:12px;max-width:74ch;background:#f7d7cf;">
+          <li style="text-wrap:pretty;">Load planning time collapsed from <strong>~2 hours to seconds</strong>, freeing the team for higher-value logistics decisions.</li>
+          <li style="text-wrap:pretty;"><strong>Space utilization improved 12%</strong>, directly reducing cost per unit shipped.</li>
+          <li style="text-wrap:pretty;"><strong>Data-recording time cut 20%</strong>, removing duplicated manual entry from the workflow.</li>
+          <li style="text-wrap:pretty;">The simulator became the <strong>team's standard tool</strong> — adopted by choice, not mandate.</li>
+          <li style="text-wrap:pretty;">The accompanying <strong>AI handbook institutionalized the method</strong>, making this a repeatable capability rather than a one-off project.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="background:#1e1b28;color:#fff;padding:56px 0;margin:0 0 72px;">
+      <div style="max-width:1120px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;">
+        <div><span style="display:block;font-family:Newsreader,Georgia,serif;font-size:40px;line-height:1.05;color:#f7d7cf;margin-bottom:10px;">2 hrs → sec</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ac968f;">Load-plan turnaround</span></div>
+        <div><span style="display:block;font-family:Newsreader,Georgia,serif;font-size:40px;line-height:1.05;color:#f7d7cf;margin-bottom:10px;">+12%</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ac968f;">Container space utilization</span></div>
+        <div><span style="display:block;font-family:Newsreader,Georgia,serif;font-size:40px;line-height:1.05;color:#f7d7cf;margin-bottom:10px;">−20%</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ac968f;">Data-recording time</span></div>
+        <div><span style="display:block;font-family:Newsreader,Georgia,serif;font-size:40px;line-height:1.05;color:#f7d7cf;margin-bottom:10px;">Standard</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ac968f;">Now the team's default tool</span></div>
+      </div>
+    </div>
+
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;">
+      <figure style="margin:0 0 44px;">
+        <img src="images/sim-plan.png" alt="Container Simulator: top and side views for 20-foot, 40-foot, and 40-foot high cube containers" style="width:100%;height:auto;display:block;border:1px solid #eddfda;">
+        <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#7a6a66;margin-top:12px;letter-spacing:.04em;line-height:1.6;">Figure 1 — The simulator plans one order against three container types at once, returning length and volume utilization with top and side views. Product names, SKUs, and prices are blurred.</figcaption>
+      </figure>
+
+      <figure style="margin:0 0 80px;display:grid;grid-template-columns:1fr 1fr;gap:24px;">
+        <div>
+          <img src="images/sim-3d.png" alt="Isometric 3D view of a loaded 20-foot container" style="width:100%;height:auto;display:block;border:1px solid #eddfda;">
+          <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#7a6a66;margin-top:12px;letter-spacing:.04em;line-height:1.6;">Figure 2 — Isometric view from the container door, with remaining free length called out so a planner can see what is still sellable space.</figcaption>
+        </div>
+        <div>
+          <img src="images/sim-costs.png" alt="Simulator output tables with quantities, stack heights, fit warnings, and estimated FOB cost" style="width:100%;height:auto;display:block;border:1px solid #eddfda;">
+          <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#7a6a66;margin-top:12px;letter-spacing:.04em;line-height:1.6;">Figure 3 — Per-container output: quantities, stack heights, height-clearance warnings, and an estimated FOB cost that converts directly into a purchase order.</figcaption>
+        </div>
+      </figure>
+
+      <div style="display:flex;align-items:baseline;gap:18px;padding:14px 20px;background:#1e1b28;">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ac968f;">Project</span>
+        <span style="font-family:Newsreader,Georgia,serif;font-size:26px;line-height:1;color:#f7d7cf;">02</span>
+        <span id="project-02" style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e5cfc9;scroll-margin-top:80px;">The Second Act — Extending the Legacy</span>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;padding:24px 0 20px;border-bottom:2px solid #1e1b28;">
+        <div>
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:34px;line-height:1.15;margin:0 0 8px;color:#1e1b28;">RAG-Based Internal AI Knowledge Base</h3>
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#7a6a66;">Vectornate USA · Product Development · Retrieval-Augmented Generation</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:34px 0;border-bottom:1px solid #eddfda;">
+        <h4 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">The Problem</h4>
+        <p style="margin:0;max-width:74ch;text-wrap:pretty;">The simulator solved one bottleneck, but a broader one remained: product specs, supplier documentation, and internal know-how were scattered across files and inboxes. Finding a single answer meant asking around or searching folder by folder — the same tribal-knowledge failure mode, in a different form.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:34px 0 44px;">
+        <h4 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">My Actions &amp; The Impact</h4>
+        <div style="max-width:74ch;">
+          <p style="margin:0 0 16px;text-wrap:pretty;">I built an internal knowledge base using <strong>retrieval-augmented generation (RAG)</strong>, indexing company documentation so colleagues could ask a question in plain language and get a grounded, sourced answer instead of a folder path.</p>
+          <p style="margin:0;text-wrap:pretty;">The result was a <strong>substantial reduction in search time</strong> and a single point of truth for product information — reinforcing the same principle as the simulator: convert knowledge that lives in people into a system the whole team can use.</p>
+        </div>
+      </div>
+
+      <figure style="margin:0 0 80px;">
+        <img src="images/rag-chat.png" alt="Internal AI assistant answering a question, grounded in the company handbook and RMA classification" style="width:100%;height:auto;display:block;border:1px solid #eddfda;">
+        <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#7a6a66;margin-top:12px;letter-spacing:.04em;line-height:1.6;">Figure 4 — The internal assistant answers in plain language, grounded in the product handbook and RMA classification, and cites its sources. Colleagues can thumbs-up or annotate an answer, which feeds the next version of the knowledge base.</figcaption>
+      </figure>
+
+      <div style="display:flex;align-items:baseline;gap:18px;padding:14px 20px;background:#1e1b28;margin-bottom:34px;">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ac968f;">Project</span>
+        <span style="font-family:Newsreader,Georgia,serif;font-size:26px;line-height:1;color:#f7d7cf;">03</span>
+        <span id="project-03" style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e5cfc9;scroll-margin-top:80px;">Supporting Work at Vectornate USA</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:44px;">
+        <div style="border-top:2px solid #1e1b28;padding-top:20px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">01</span>
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:23px;line-height:1.2;margin:8px 0 10px;color:#1e1b28;">Competitive Analysis &amp; SKU Pricing</h3>
+          <p style="margin:0 0 16px;font-size:15.5px;color:#7a6a66;">Weekly market intelligence translated into pricing action.</p>
+          <ul style="margin:0;padding-left:0;list-style:none;display:grid;gap:9px;font-size:15.5px;">
+            <li>Tracked <strong>10 competitors</strong> weekly to inform product strategy</li>
+            <li>Surfaced <strong>4 growth opportunities</strong> and <strong>2 new product concepts</strong></li>
+            <li>Modeled pricing across <strong>32 SKUs</strong></li>
+            <li>Informed a <strong>5% price adjustment</strong> that lifted gross margin <strong>3 points</strong></li>
+          </ul>
+        </div>
+        <div style="border-top:2px solid #1e1b28;padding-top:20px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">02</span>
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:23px;line-height:1.2;margin:8px 0 10px;color:#1e1b28;">Robotics Expansion Research</h3>
+          <p style="margin:0 0 16px;font-size:15.5px;color:#7a6a66;">Groundwork for the company's move into a new product category.</p>
+          <ul style="margin:0;padding-left:0;list-style:none;display:grid;gap:9px;font-size:15.5px;">
+            <li>Benchmarked open-weight models — <strong>Gemma, Qwen, Llama</strong></li>
+            <li>Assessed candidate chip boards on <strong>specification, compute, and cost</strong></li>
+            <li>Engaged <strong>8 robotics manufacturers</strong> to test feasibility and sourcing</li>
+          </ul>
+        </div>
+        <div style="border-top:2px solid #1e1b28;padding-top:20px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">03</span>
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:23px;line-height:1.2;margin:8px 0 10px;color:#1e1b28;">AI Enablement &amp; Documentation</h3>
+          <p style="margin:0 0 16px;font-size:15.5px;color:#7a6a66;">Making the capability outlast the internship.</p>
+          <ul style="margin:0;padding-left:0;list-style:none;display:grid;gap:9px;font-size:15.5px;">
+            <li>Authored an <strong>internal AI handbook</strong> for the team</li>
+            <li>Standardized prompting and validation practices</li>
+            <li>Trained colleagues on both the simulator and the knowledge base</li>
+          </ul>
+        </div>
+      </div>
+
+      <figure style="margin:56px 0 0;">
+        <img src="images/chip-compare-v2.png" alt="Single-board computer vendor and price comparison for the AI fogger project" style="width:100%;height:auto;display:block;border:1px solid #eddfda;">
+        <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#7a6a66;margin-top:12px;letter-spacing:.04em;line-height:1.6;">Figure 5 — Board evaluation for the robotics expansion: each candidate scored on AI accelerator, memory, storage, ability to run Gemma on-device, and path to mass production, with a recommendation and stated assumptions. Vendors and prices are blurred.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="stories" style="background:#f7d7cf;padding:104px 0 96px;">
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;">
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;margin-bottom:64px;">
+        <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#8c6f67;">Section Two</p>
+        <div>
+          <h2 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:46px;line-height:1.1;letter-spacing:-.015em;margin:0 0 20px;color:#1e1b28;">Behavioral Agility &amp; Resilience Story Bank</h2>
+          <p style="margin:0;font-size:19px;line-height:1.55;color:#7a6a66;max-width:68ch;text-wrap:pretty;">Five interview-ready anecdotes in STAR format, each drawn from my Product Development internship at Vectornate USA and framed through a course concept — evidence over adjectives.</p>
+        </div>
+      </div>
+
+      <article style="background:#fff;padding:40px 44px;margin-bottom:24px;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid #eddfda;">
+          <div style="display:flex;gap:20px;align-items:baseline;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">01</span>
+            <p style="margin:0;font-family:Newsreader,Georgia,serif;font-size:29px;line-height:1.2;color:#1e1b28;max-width:30ch;">“What is your greatest strength?”</p>
+          </div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8c6f67;border:1px solid #eddfda;padding:7px 12px;white-space:nowrap;">Drucker · Feedback Analysis</span>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;gap:20px 40px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Situation</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">When I joined Vectornate as a Product Development intern, I expected my value to come from analytical horsepower — the modeling and benchmarking work I'd been trained for at Columbia and Penn State. I wrote down that expectation early, in the spirit of Drucker's feedback analysis: predict the outcome, then compare it against what actually happens.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Task</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">Over several months I tracked which of my contributions the team actually returned to and relied on, rather than which ones I personally found most sophisticated.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Action</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">I compared my prediction with the evidence. My most technically demanding analysis was read once and filed. What the team came back to, week after week, was the container-loading simulator and the AI handbook — the work where I had translated a complex method into something a non-specialist could operate without me in the room. I deliberately shifted my effort toward that translation layer: simplifying outputs, writing usable documentation, and sitting with colleagues while they ran the tools themselves.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:20px;">Result</span>
+          <p style="margin:0;background:#fdf1ee;border-left:2px solid #ac968f;padding:18px 22px;max-width:78ch;text-wrap:pretty;">The evidence corrected my self-assessment. My strength is not analysis alone — it is <strong>turning analysis into a system other people will actually adopt</strong>. The simulator became the team's standard tool and the handbook became onboarding material, both because they were built to be used, not admired. I now apply feedback analysis deliberately: I write down the expected outcome before a project, then hold my assumptions against the record.</p>
+        </div>
+      </article>
+
+      <article style="background:#fff;padding:40px 44px;margin-bottom:24px;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid #eddfda;">
+          <div style="display:flex;gap:20px;align-items:baseline;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">02</span>
+            <p style="margin:0;font-family:Newsreader,Georgia,serif;font-size:29px;line-height:1.2;color:#1e1b28;max-width:30ch;">“Describe a time you dealt with conflict.”</p>
+          </div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8c6f67;border:1px solid #eddfda;padding:7px 12px;white-space:nowrap;">DiSCflex · Style Flexing</span>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;gap:20px 40px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Situation</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">The container-loading process I was automating belonged to colleagues who had run it manually for a long time and had good reason to trust their own judgment. When I first presented the simulator, the response was skeptical — an AI tool proposing to replace two hours of experienced human decision-making reads as a risk, not a gift.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Task</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">I needed the tool adopted voluntarily. A simulator nobody trusts is worth nothing, no matter how good its output.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Action</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">Reading the situation through DiSCflex, I recognized that I had been communicating in my own preferred style — fast, conceptual, focused on the upside — to colleagues whose style prioritized accuracy, stability, and proof. So I flexed. I stopped pitching and started asking: I had them walk me through their process and the exceptions they applied from memory, which surfaced constraints I had missed. I then re-ran the simulator against historical loads so they could check it against outcomes they already knew, and I framed the tool as support for their judgment rather than a replacement for it. I changed my pace, led with evidence instead of possibility, and let them set the rollout timing.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:20px;">Result</span>
+          <p style="margin:0;background:#fdf1ee;border-left:2px solid #ac968f;padding:18px 22px;max-width:78ch;text-wrap:pretty;">Skepticism turned into ownership. The team adopted the simulator as their <strong>standard tool by choice</strong>, and their exception knowledge made the output materially better than my first version — contributing directly to the <strong>12% space-utilization gain</strong>. The lesson stuck: resistance is usually a signal about communication style, not about the merits of the idea.</p>
+        </div>
+      </article>
+
+      <article style="background:#fff;padding:40px 44px;margin-bottom:24px;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid #eddfda;">
+          <div style="display:flex;gap:20px;align-items:baseline;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">03</span>
+            <p style="margin:0;font-family:Newsreader,Georgia,serif;font-size:29px;line-height:1.2;color:#1e1b28;max-width:30ch;">“How do you handle a fast-paced environment?”</p>
+          </div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8c6f67;border:1px solid #eddfda;padding:7px 12px;white-space:nowrap;">VUCA Leadership · GRIT</span>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;gap:20px 40px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Situation</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">Vectornate decided to explore expansion into robotics — a category the company had not operated in before. There was no existing playbook, no internal expertise to inherit, and a landscape of open-weight models and hardware that changes month to month. It was a textbook VUCA problem: volatile technology, uncertain requirements, complex trade-offs, ambiguous success criteria.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Task</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">As the Product Development intern on the effort, I had to produce a defensible recommendation on which models and chip boards were viable, and which manufacturers were worth engaging — while the target specification was still being defined.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Action</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">Rather than wait for certainty that was not coming, I imposed structure on the ambiguity. I benchmarked <strong>Gemma, Qwen, and Llama</strong> on a consistent set of criteria so the comparison would hold even as requirements shifted, and evaluated candidate chip boards on specification, compute, and cost — deliberately choosing dimensions that would stay relevant under multiple possible product directions. Several early candidates failed on the compute-versus-cost trade-off, so I reset the evaluation criteria and ran it again. In parallel I engaged <strong>8 robotics manufacturers</strong> directly, because supplier reality is the fastest correction to desk research. I re-ran the analysis each time new constraints appeared instead of defending the earlier version.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:20px;">Result</span>
+          <p style="margin:0;background:#fdf1ee;border-left:2px solid #ac968f;padding:18px 22px;max-width:78ch;text-wrap:pretty;">The work produced a structured evaluation the team could act on and a live set of manufacturer relationships where none had existed. More durably, it taught me how I operate under volatility: <strong>Growth</strong> — I learned an unfamiliar hardware domain from zero; <strong>Resilience</strong> — I treated dead-end candidates as information, not failure; <strong>Initiative</strong> — I contacted manufacturers rather than waiting for direction; <strong>Tenacity</strong> — I kept re-running the analysis until the recommendation held up. In fast-paced environments I don't wait for clarity; I build the framework that produces it.</p>
+        </div>
+      </article>
+
+      <article style="background:#fff;padding:40px 44px;margin-bottom:24px;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid #eddfda;">
+          <div style="display:flex;gap:20px;align-items:baseline;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">04</span>
+            <p style="margin:0;font-family:Newsreader,Georgia,serif;font-size:29px;line-height:1.2;color:#1e1b28;max-width:30ch;">“How do you make difficult decisions?”</p>
+          </div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8c6f67;border:1px solid #eddfda;padding:7px 12px;white-space:nowrap;">Christensen · How Will You Measure Your Life?</span>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;gap:20px 40px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Situation</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">My weekly competitive analysis and SKU-level pricing model pointed toward a price adjustment across the portfolio. Pricing recommendations are uncomfortable to deliver: the analysis is mine, but the consequences land on customer relationships and on colleagues who have to defend the change.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Task</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">I had to decide what to actually recommend — and how much to caveat it — knowing that an intern's confident number can move a real decision.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Action</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">Christensen's argument that integrity is not situational — that "100% of the time is easier than 98%" — shaped how I handled it. It would have been easier to present only the favorable scenario, or to soften the recommendation so I couldn't be blamed for it. Instead I modeled pricing across all <strong>32 SKUs</strong>, showed where the analysis was strong and where the data was thin, and stated plainly which assumptions the conclusion depended on. I recommended the adjustment and named the risk that came with it, rather than hedging to protect myself.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:20px;">Result</span>
+          <p style="margin:0;background:#fdf1ee;border-left:2px solid #ac968f;padding:18px 22px;max-width:78ch;text-wrap:pretty;">The analysis informed a <strong>5% price adjustment that improved gross margin by 3 points</strong>. The outcome mattered, but the decision rule matters more to me: I make difficult calls by being explicit about what the evidence does and does not support, and by refusing to shade a recommendation for my own comfort. That standard is the one I intend to carry into every role — not one I apply when it happens to be convenient.</p>
+        </div>
+      </article>
+
+      <article style="background:#fff;padding:40px 44px;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid #eddfda;">
+          <div style="display:flex;gap:20px;align-items:baseline;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#ac968f;">05</span>
+            <p style="margin:0;font-family:Newsreader,Georgia,serif;font-size:29px;line-height:1.2;color:#1e1b28;max-width:30ch;">“Where do you see yourself in 5 years?”</p>
+          </div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8c6f67;border:1px solid #eddfda;padding:7px 12px;white-space:nowrap;">Mastery &amp; Freedom · Next Career Steps</span>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;gap:20px 40px;">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Situation</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">My path has been deliberately cumulative: a B.S. in Supply Chain Management from Penn State, an M.S. in Applied Analytics at Columbia, and a Product Development internship at Vectornate where I applied AI to real operating problems.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Task</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">The question is not which title I want, but which capability I want to own well enough that the title follows.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:4px;">Action</span>
+          <p style="margin:0;max-width:78ch;text-wrap:pretty;">I'm pursuing mastery at a specific intersection: <strong>operational and product data, applied AI systems, and the judgment to decide what should actually be built.</strong> Concretely, that means deepening three skills — designing AI systems that survive contact with real users (the simulator and the RAG knowledge base were first attempts), quantifying business impact rigorously enough to defend a pricing or product decision, and communicating both to non-technical stakeholders well enough that they adopt the result.</p>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;padding-top:20px;">Result</span>
+          <p style="margin:0;background:#fdf1ee;border-left:2px solid #ac968f;padding:18px 22px;max-width:78ch;text-wrap:pretty;">In five years I expect to be leading analytics or product work in a U.S. company where those three skills sit in one role — building tools that outlast my tenure, as the simulator and handbook did at Vectornate. Mastery is the goal because it is what produces freedom: the deeper the capability, the more say I have in which problems are worth solving.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="plan" style="padding:104px 0 96px;">
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;">
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;margin-bottom:64px;">
+        <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#8c6f67;">Section Three</p>
+        <div>
+          <h2 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:46px;line-height:1.1;letter-spacing:-.015em;margin:0 0 20px;color:#1e1b28;">Strategic One-Year Career Plan</h2>
+          <p style="margin:0;font-size:19px;line-height:1.55;color:#7a6a66;max-width:68ch;text-wrap:pretty;">Careers are not planned in a straight line; they are discovered through experiments. Following Koloc's model, the next twelve months are structured as three deliberate experiments — each with a hypothesis, defined actions, and a signal that tells me whether it worked.</p>
+        </div>
+      </div>
+
+      <div style="border-left:1px solid #e2cfc9;margin-left:7px;">
+      <div style="position:relative;display:grid;grid-template-columns:180px 1fr;gap:48px;padding:8px 0 44px 40px;">
+        <span style="position:absolute;left:-7px;top:14px;width:13px;height:13px;border-radius:50%;background:#1e1b28;box-shadow:0 0 0 4px #fef6f6;"></span>
+        <div>
+          <p style="margin:0 0 4px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">Experiment 01</p>
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#7a6a66;">Aug – Dec 2026</p>
+        </div>
+        <div style="max-width:78ch;">
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.15;margin:0 0 12px;color:#1e1b28;">Deepen &amp; Convert</h3>
+          <p style="margin:0 0 20px;font-family:Newsreader,Georgia,serif;font-style:italic;font-size:19px;line-height:1.5;color:#8c6f67;text-wrap:pretty;">Hypothesis: If I ship one more durable AI system at Vectornate, I convert the internship into a full-time U.S. offer and prove the capability is repeatable, not a one-off.</p>
+          <ul style="margin:0 0 20px;padding-left:0;list-style:none;display:grid;gap:11px;">
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Complete the M.S. in Applied Analytics at Columbia (December 2026)</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Extend the RAG knowledge base and simulator into a documented internal AI toolkit</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Quantify the business impact of each tool in dollar terms, not just percentages</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Convert the internship into a full-time role, or secure a strong reference and a portfolio-ready case study</li>
+          </ul>
+          <p style="margin:0;padding-top:14px;border-top:1px solid #eddfda;font-size:15px;color:#7a6a66;"><strong style="color:#1e1b28;">Signal it worked:</strong> a full-time offer or advanced-stage U.S. interviews, plus a third shipped tool with measured impact.</p>
+        </div>
+      </div>
+
+      <div style="position:relative;display:grid;grid-template-columns:180px 1fr;gap:48px;padding:8px 0 44px 40px;">
+        <span style="position:absolute;left:-7px;top:14px;width:13px;height:13px;border-radius:50%;background:#1e1b28;box-shadow:0 0 0 4px #fef6f6;"></span>
+        <div>
+          <p style="margin:0 0 4px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">Experiment 02</p>
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#7a6a66;">Jan – Jun 2027</p>
+        </div>
+        <div style="max-width:78ch;">
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.15;margin:0 0 12px;color:#1e1b28;">Test the Applied-AI Product Hypothesis</h3>
+          <p style="margin:0 0 20px;font-family:Newsreader,Georgia,serif;font-style:italic;font-size:19px;line-height:1.5;color:#8c6f67;text-wrap:pretty;">Hypothesis: My strongest fit is where analytics meets product decisions — so I should test whether the market values that combination before specializing further.</p>
+          <ul style="margin:0 0 20px;padding-left:0;list-style:none;display:grid;gap:11px;">
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Publish two portfolio projects applying LLMs and RAG to supply-chain or medtech operations</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Interview across all four target tracks — data analyst/scientist, product/business analyst, AI product, and supply-chain analytics — and let response rates, not preference, reveal the fit</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Build a U.S. network of 20+ practitioners in applied-AI and analytics roles</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Track which interview conversations energize me and which drain me, as evidence about the work itself</li>
+          </ul>
+          <p style="margin:0;padding-top:14px;border-top:1px solid #eddfda;font-size:15px;color:#7a6a66;"><strong style="color:#1e1b28;">Signal it worked:</strong> a clear pattern in which track produces the most traction, backed by real interview data rather than assumption.</p>
+        </div>
+      </div>
+
+      <div style="position:relative;display:grid;grid-template-columns:180px 1fr;gap:48px;padding:8px 0 8px 40px;">
+        <span style="position:absolute;left:-7px;top:14px;width:13px;height:13px;border-radius:50%;background:#1e1b28;box-shadow:0 0 0 4px #fef6f6;"></span>
+        <span style="position:absolute;left:-7px;bottom:-8px;width:13px;height:13px;border-radius:50%;background:#f7d7cf;border:1px solid #ac968f;box-shadow:0 0 0 4px #fef6f6;"></span>
+        <div>
+          <p style="margin:0 0 4px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">Experiment 03</p>
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#7a6a66;">Jul – Dec 2027</p>
+        </div>
+        <div style="max-width:78ch;">
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.15;margin:0 0 12px;color:#1e1b28;">Commit &amp; Build Depth</h3>
+          <p style="margin:0 0 20px;font-family:Newsreader,Georgia,serif;font-style:italic;font-size:19px;line-height:1.5;color:#8c6f67;text-wrap:pretty;">Hypothesis: Once the evidence points to one track, depth beats breadth — a credential plus a role where analytics and product ownership sit together will compound fastest.</p>
+          <ul style="margin:0 0 20px;padding-left:0;list-style:none;display:grid;gap:11px;">
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Earn one technical credential aligned to the winning track — cloud/data engineering, ML, or supply-chain certification</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Land a full-time U.S. role in that track and negotiate for scope, not just title</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Set a 90-day plan to ship one measurable system in the first quarter, repeating the Vectornate pattern</li>
+            <li style="padding-left:22px;border-left:1px solid #eddfda;">Re-run Drucker's feedback analysis at the six-month mark to check the choice against evidence</li>
+          </ul>
+          <p style="margin:0;padding-top:14px;border-top:1px solid #eddfda;font-size:15px;color:#7a6a66;"><strong style="color:#1e1b28;">Signal it worked:</strong> employed in a U.S. role that combines analysis and product decisions, with one shipped system others rely on.</p>
+        </div>
+      </div>
+
+      </div>
+
+      <div style="display:grid;grid-template-columns:180px 1fr;gap:56px;padding:72px 0 0;">
+        <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#8c6f67;">Where I Belong</p>
+        <div>
+          <h3 style="font-family:Newsreader,Georgia,serif;font-weight:400;font-size:32px;line-height:1.15;margin:0 0 8px;color:#1e1b28;">Environment, not just role</h3>
+          <p style="margin:0 0 36px;font-size:16px;color:#7a6a66;">Drucker's question of where a person performs best.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:44px;">
+            <div>
+              <h4 style="margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid #eddfda;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;">Environments Where I Perform Best</h4>
+              <ul style="margin:0;padding-left:0;list-style:none;display:grid;gap:14px;font-size:16px;">
+                <li style="text-wrap:pretty;"><strong>Lean teams with real ownership.</strong> At Vectornate I was able to identify a problem, build the tool, and drive its adoption — the full arc. I do my best work where the distance between noticing a problem and fixing it is short.</li>
+                <li style="text-wrap:pretty;"><strong>Companies scaling into AI, not already saturated by it.</strong> My advantage is being early and practical — introducing AI where none exists yet and making it stick.</li>
+                <li style="text-wrap:pretty;"><strong>Operationally grounded businesses.</strong> Physical products, supply chains, and healthcare — domains where analysis has consequences you can measure in cost, time, and utilization.</li>
+                <li style="text-wrap:pretty;"><strong>Cultures that value adoption over sophistication.</strong> I measure my work by whether people keep using it after I stop presenting it.</li>
+              </ul>
+            </div>
+            <div>
+              <h4 style="margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid #eddfda;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8c6f67;">Target Roles &amp; Market</h4>
+              <p style="margin:0 0 18px;font-size:16px;color:#7a6a66;">Seeking full-time roles in the United States, across four converging tracks:</p>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;">
+                <span style="font-size:14px;background:#f7d7cf;color:#332e42;padding:8px 13px;font-weight:600;">Data Analyst / Data Scientist</span>
+                <span style="font-size:14px;background:#f7d7cf;color:#332e42;padding:8px 13px;font-weight:600;">Product / Business Analyst</span>
+                <span style="font-size:14px;background:#f7d7cf;color:#332e42;padding:8px 13px;font-weight:600;">AI &amp; Product Management</span>
+                <span style="font-size:14px;background:#f7d7cf;color:#332e42;padding:8px 13px;font-weight:600;">Supply Chain / Operations Analytics</span>
+              </div>
+              <p style="margin:0;font-size:16px;text-wrap:pretty;">These are not four separate ambitions but four entry points into the same capability: using data and applied AI to decide what gets built and to prove it worked. My background — supply chain fundamentals, applied analytics training, and shipped AI tooling — sits at their intersection.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#1e1b28;color:#d9c2bc;padding:44px 0;">
+    <div style="max-width:1120px;margin:0 auto;padding:0 40px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;">
+      <span>Fei (Freya) Long · Professional E-Portfolio</span>
+      <span><a href="mailto:freyalong317@gmail.com" style="color:#f7d7cf;text-decoration:none;">freyalong317@gmail.com</a> · <a href="https://www.linkedin.com/in/fei-long-11605b1b0" target="_blank" rel="noopener" style="color:#f7d7cf;text-decoration:none;">LinkedIn</a></span>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  componentDidMount() {
+    const links = Array.from(document.querySelectorAll('a[data-nav]'));
+    if (!links.length) return;
+    const targets = links.map(a => document.querySelector(a.getAttribute('href')));
+    const sync = () => {
+      const y = window.scrollY + 140;
+      let cur = 0;
+      targets.forEach((s, i) => { if (s && s.offsetTop <= y) cur = i; });
+      links.forEach((a, i) => {
+        const on = i === cur;
+        a.style.borderBottomColor = on ? '#8c6f67' : 'transparent';
+        a.children[1].style.color = on ? '#1e1b28' : '#7a6a66';
+      });
+    };
+    this._sync = sync;
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  }
+  componentWillUnmount() {
+    if (this._sync) {
+      window.removeEventListener('scroll', this._sync);
+      window.removeEventListener('resize', this._sync);
+    }
+  }
+  renderVals() {
+    return { print: () => window.print() };
+  }
+}
+</script>
+</body>
+</html>
