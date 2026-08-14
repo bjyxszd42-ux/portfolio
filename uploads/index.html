@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fei (Freya) Long — Professional E-Portfolio</title>
+<meta name="description" content="Professional e-portfolio of Fei (Freya) Long: Product Development internship at Vectornate USA, behavioral story bank, and a strategic one-year career plan.">
+<meta name="author" content="Fei (Freya) Long">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fei (Freya) Long — Professional E-Portfolio">
+<meta property="og:description" content="Product Development at Vectornate USA: an AI container-loading simulator, a RAG knowledge base, a STAR story bank, and a strategic one-year career plan.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e1b28'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23f7d7cf' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#1e1b28;
+    --navy-soft:#332e42;
+    --accent:#8c6f67;
+    --accent-soft:#ac968f;
+    --accent-tint:#f7d7cf;
+    --ink:#23202b;
+    --muted:#7a6a66;
+    --line:#eddfda;
+    --bg:#fef6f6;
+    --bg-alt:#f7d7cf;
+    --card:#ffffff;
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16.5px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:0 32px;}
+
+  /* ---------- Header ---------- */
+  header.masthead{
+    background:var(--navy);
+    color:#fff;
+    padding:64px 0 56px;
+    border-bottom:7px solid #f7d7cf;
+  }
+  .masthead-grid{display:flex;gap:40px;align-items:center;flex-wrap:wrap;}
+  .headshot{
+    width:132px;height:132px;flex:0 0 132px;
+    border-radius:50%;
+    border:2px dashed rgba(255,255,255,.45);
+    background:rgba(255,255,255,.06);
+    display:flex;align-items:center;justify-content:center;
+    text-align:center;font-size:11px;line-height:1.4;
+    color:rgba(255,255,255,.65);letter-spacing:.04em;text-transform:uppercase;
+    overflow:hidden;
+  }
+  .headshot img{width:100%;height:100%;object-fit:cover;display:block;}
+  .masthead-text{flex:1 1 380px;min-width:280px;}
+  h1{
+    font-family:var(--serif);
+    font-size:44px;line-height:1.12;margin:0 0 8px;
+    font-weight:600;letter-spacing:-.01em;
+  }
+  .role-line{
+    font-size:17px;color:#f7d7cf;margin:0 0 18px;font-weight:500;
+  }
+  .contact{
+    display:flex;flex-wrap:wrap;gap:8px 22px;
+    font-size:14.5px;color:#e5cfc9;
+  }
+  .contact a{color:#f7d7cf;text-decoration:none;border-bottom:1px solid rgba(247,215,207,.45);}
+  .contact a:hover{color:#fff;border-bottom-color:#fff;}
+
+  /* ---------- Nav ---------- */
+  nav.toc{
+    position:sticky;top:0;z-index:20;
+    background:rgba(254,246,246,.96);
+    backdrop-filter:saturate(180%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.toc ul{
+    max-width:1000px;margin:0 auto;padding:0 32px;
+    list-style:none;display:flex;gap:32px;flex-wrap:wrap;
+  }
+  nav.toc a{
+    display:block;padding:15px 0;
+    font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;
+  }
+  nav.toc a:hover{color:var(--navy);border-bottom-color:var(--accent);}
+  nav.toc a.active{color:var(--navy);border-bottom-color:var(--accent);}
+  nav.toc li.print-li{margin-left:auto;}
+  .printbtn{
+    appearance:none;background:transparent;cursor:pointer;
+    border:1px solid var(--line);border-radius:3px;
+    margin:9px 0;padding:6px 14px;
+    font-family:var(--sans);font-size:12px;font-weight:600;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+  }
+  .printbtn:hover{color:var(--navy);border-color:var(--accent);background:var(--accent-tint);}
+
+  /* ---------- Sections ---------- */
+  section{padding:68px 0;border-bottom:1px solid var(--line);}
+  section.alt{background:var(--bg-alt);}
+  .eyebrow{
+    font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 10px;
+  }
+  h2{
+    font-family:var(--serif);
+    font-size:32px;line-height:1.2;margin:0 0 12px;color:var(--navy);font-weight:600;
+  }
+  .section-intro{
+    font-size:17px;color:var(--muted);margin:0 0 40px;max-width:70ch;
+  }
+  h3{
+    font-family:var(--serif);
+    font-size:22px;margin:0 0 10px;color:var(--navy);font-weight:600;
+  }
+  h4{
+    font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 8px;
+  }
+  p{margin:0 0 16px;}
+  ul.clean{margin:0 0 16px;padding-left:20px;}
+  ul.clean li{margin-bottom:9px;}
+
+  /* ---------- Case study ---------- */
+  .case-head{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    gap:24px;flex-wrap:wrap;
+    padding-bottom:22px;margin-bottom:30px;border-bottom:2px solid var(--navy);
+  }
+  .case-head h3{font-size:27px;margin:0 0 6px;}
+  .case-meta{font-size:14.5px;color:var(--muted);margin:0;}
+  .badge{
+    display:inline-block;background:var(--accent-tint);color:var(--navy-soft);
+    font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:6px 13px;border-radius:3px;white-space:nowrap;
+  }
+
+  .prta{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:36px;}
+  .block{
+    background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent-soft);
+    padding:22px 24px;border-radius:2px;
+  }
+  section.alt .block{background:var(--card);}
+  section.alt .star-row.result .v{background:#fbe9e5;}
+  .block p:last-child,.block ul:last-child{margin-bottom:0;}
+
+  /* ---------- Metrics ---------- */
+  .metrics{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);margin:0 0 36px;
+  }
+  .metric{background:var(--card);padding:24px 20px;text-align:center;}
+  .metric .num{
+    font-family:var(--serif);font-size:32px;line-height:1.1;
+    color:var(--navy);font-weight:600;display:block;margin-bottom:6px;
+  }
+  .metric .lab{font-size:13px;color:var(--muted);line-height:1.4;}
+
+  /* ---------- Image placeholders ---------- */
+  .figure{margin:0 0 36px;}
+  .imgbox{
+    border:2px dashed #d6bfb9;background:var(--card);border-radius:3px;
+    min-height:280px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:34px 24px;color:var(--muted);
+  }
+  .imgbox .icon{font-family:var(--serif);font-size:30px;color:#c4aaa3;margin-bottom:10px;}
+  .imgbox .t{font-size:14.5px;font-weight:600;color:var(--muted);margin-bottom:5px;}
+  .imgbox .s{font-size:13px;max-width:46ch;line-height:1.5;}
+  .imgbox img{max-width:100%;height:auto;display:block;}
+  figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;font-style:italic;}
+  .imgbox.short{min-height:200px;}
+
+  /* ---------- Secondary cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy);
+    padding:24px;border-radius:2px;
+    transition:box-shadow .18s ease, transform .18s ease;
+  }
+  .card:hover{box-shadow:0 8px 24px rgba(30,27,40,.13);transform:translateY(-2px);}
+  .card h3{font-size:18px;margin-bottom:8px;}
+  .card p{font-size:15px;color:var(--muted);margin-bottom:12px;}
+  .card ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--ink);}
+  .card ul li{margin-bottom:6px;}
+
+  .divider-label{
+    font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin:52px 0 22px;
+    padding-bottom:10px;border-bottom:1px solid var(--line);
+  }
+
+  /* ---------- STAR ---------- */
+  .star{
+    background:var(--card);border:1px solid var(--line);border-radius:2px;
+    margin-bottom:24px;overflow:hidden;
+  }
+  .star-head{
+    background:var(--navy);color:#fff;padding:18px 26px;
+    display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
+  }
+  .star-head .q{font-family:var(--serif);font-size:19px;font-weight:600;margin:0;}
+  .star-head .fw{
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:#f7d7cf;background:rgba(247,215,207,.14);padding:5px 11px;border-radius:3px;white-space:nowrap;
+  }
+  .star-body{padding:26px;}
+  .star-row{display:grid;grid-template-columns:104px 1fr;gap:18px;margin-bottom:15px;}
+  .star-row:last-child{margin-bottom:0;}
+  .star-row .k{
+    font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);padding-top:3px;
+  }
+  .star-row .v{margin:0;}
+  .star-row.result .v{
+    background:var(--accent-tint);padding:14px 16px;border-radius:2px;
+    border-left:3px solid var(--accent-soft);
+  }
+
+  /* ---------- Timeline ---------- */
+  .timeline{position:relative;margin:0 0 46px;padding-left:0;}
+  .tl-item{
+    display:grid;grid-template-columns:150px 1fr;gap:0;
+    border-left:2px solid var(--line);position:relative;
+  }
+  .tl-item:last-child{border-left-color:transparent;}
+  .tl-item::before{
+    content:"";position:absolute;left:-8px;top:26px;
+    width:14px;height:14px;border-radius:50%;
+    background:var(--navy);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--navy);
+  }
+  .tl-when{
+    padding:22px 24px 30px 28px;
+    font-size:13.5px;font-weight:700;letter-spacing:.05em;
+    color:var(--navy);text-transform:uppercase;line-height:1.45;
+  }
+  .tl-what{padding:22px 0 30px;}
+  .tl-what h3{font-size:20px;margin-bottom:4px;}
+  .tl-hyp{
+    font-size:14px;color:var(--accent);font-weight:600;
+    margin:0 0 12px;font-style:italic;
+  }
+  .tl-what ul{margin:0 0 14px;padding-left:18px;font-size:15.5px;}
+  .tl-what ul li{margin-bottom:7px;}
+  .tl-metric{
+    font-size:13.5px;color:var(--muted);
+    border-top:1px dashed var(--line);padding-top:10px;
+  }
+  .tl-metric strong{color:var(--navy);}
+
+  .belong{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:8px;}
+  .belong .block{border-left-color:var(--navy);}
+  .tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;}
+  .tag{
+    font-size:13px;background:var(--accent-tint);color:var(--navy-soft);
+    padding:6px 12px;border-radius:3px;font-weight:600;
+  }
+
+  footer{background:var(--navy);color:#d9c2bc;padding:34px 0;font-size:14px;}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+  footer a{color:#f7d7cf;text-decoration:none;}
+  footer a:hover{color:#fff;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:820px){
+    .wrap,nav.toc ul{padding:0 22px;}
+    h1{font-size:34px;}
+    h2{font-size:26px;}
+    .prta,.cards,.belong{grid-template-columns:1fr;}
+    .metrics{grid-template-columns:1fr 1fr;}
+    .tl-item{grid-template-columns:1fr;}
+    .tl-when{padding:20px 0 0 26px;}
+    .tl-what{padding:6px 0 28px 26px;}
+    .star-row{grid-template-columns:1fr;gap:5px;}
+    nav.toc ul{gap:20px;}
+    section{padding:48px 0;}
+  }
+
+  /* ---------- Print / PDF ---------- */
+  @media print{
+    nav.toc{display:none;}
+    body{font-size:11pt;}
+    header.masthead{background:var(--navy)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .star-head{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    section{page-break-inside:avoid;padding:28px 0;}
+    .star,.card,.tl-item{page-break-inside:avoid;}
+    .card:hover{box-shadow:none;transform:none;}
+    a[href^="http"]::after{content:"";}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="masthead">
+  <div class="wrap masthead-grid">
+
+    <!-- ▼▼ REPLACE: drop your headshot here.
+         Swap the whole <div class="headshot">…</div> for:
+         <div class="headshot"><img src="images/headshot.jpg" alt="Fei (Freya) Long"></div>  ▼▼ -->
+    <div class="headshot">Add<br>headshot</div>
+
+    <div class="masthead-text">
+      <h1>Fei (Freya) Long</h1>
+      <p class="role-line">Product Development Assistant, Intern · Vectornate USA &nbsp;|&nbsp; M.S. Applied Analytics, Columbia University</p>
+      <div class="contact">
+        <span>New York, NY</span>
+        <span>(814) 777-6930</span>
+        <a href="mailto:freyalong317@gmail.com">freyalong317@gmail.com</a>
+        <a href="https://www.linkedin.com/in/fei-long-11605b1b0" target="_blank" rel="noopener">linkedin.com/in/fei-long</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAV ================= -->
+<nav class="toc">
+  <ul>
+    <li><a href="#showcase">1. Mastery &amp; Legacy Project</a></li>
+    <li><a href="#stories">2. Story Bank</a></li>
+    <li><a href="#plan">3. One-Year Career Plan</a></li>
+    <li class="print-li"><button class="printbtn" onclick="window.print()">Save as PDF</button></li>
+  </ul>
+</nav>
+
+<!-- ================= SECTION 1 ================= -->
+<section id="showcase">
+  <div class="wrap">
+    <p class="eyebrow">Section One</p>
+    <h2>Mastery &amp; Legacy Project Showcase</h2>
+    <p class="section-intro">
+      A legacy project is one that keeps working after you leave. During my Product Development internship at
+      Vectornate USA, I built two AI tools that replaced manual, tribal-knowledge processes with systems the team
+      still runs today — plus the documentation that lets anyone use them without me.
+    </p>
+
+    <div class="case-head">
+      <div>
+        <h3>AI-Powered Container-Loading Simulator</h3>
+        <p class="case-meta">Vectornate USA · Princeton, NJ · Product Development Assistant, Intern · March 2026 – Present</p>
+      </div>
+      <span class="badge">Primary Case Study</span>
+    </div>
+
+    <div class="prta">
+      <div class="block">
+        <h4>The Problem</h4>
+        <p>
+          Vectornate ships bulky disinfection and medical equipment across international lanes, where every unused
+          cubic inch of a container is money left on the table. Load planning was manual: a coordinator worked
+          through carton dimensions, weights, and stacking constraints by hand and in spreadsheets, taking roughly
+          <strong>two hours per plan</strong>.
+        </p>
+        <p>
+          The process was slow, hard to revise when an order changed, and dependent on the judgment of whoever had
+          done it longest — meaning the knowledge lived in people, not in a system.
+        </p>
+      </div>
+
+      <div class="block">
+        <h4>The Goal</h4>
+        <p>
+          Turn container load planning into something that takes seconds instead of hours, produces a
+          <em>better</em> plan rather than merely a faster one, and can be run by any member of the team without
+          specialist knowledge.
+        </p>
+        <p>
+          Success meant three things: measurable gains in space utilization, a meaningful cut in the time spent
+          recording and re-recording load data, and voluntary adoption by the people who owned the old process.
+        </p>
+      </div>
+    </div>
+
+    <div class="prta">
+      <div class="block">
+        <h4>My Role &amp; Actions</h4>
+        <ul class="clean">
+          <li><strong>Mapped the existing workflow</strong> end to end with the team that ran it, documenting the real constraints — carton dimensions, weight limits, stacking rules, and the exceptions people applied from memory.</li>
+          <li><strong>Designed and built a Claude-powered simulator</strong> that ingests order and carton data and returns an optimized loading plan, including placement logic and space-utilization output.</li>
+          <li><strong>Validated the output against historical loads</strong> before proposing rollout, so the recommendation rested on evidence rather than on the novelty of the tool.</li>
+          <li><strong>Ran adoption directly</strong> — walked the team through the tool on live orders, collected friction points, and iterated on the interface and output format until it fit how they actually work.</li>
+          <li><strong>Wrote an internal AI handbook</strong> covering the simulator and broader AI workflows, so the capability transfers to colleagues and future hires instead of leaving with me.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h4>The Impact</h4>
+        <ul class="clean">
+          <li>Load planning time collapsed from <strong>~2 hours to seconds</strong>, freeing the team for higher-value logistics decisions.</li>
+          <li><strong>Space utilization improved 12%</strong>, directly reducing cost per unit shipped.</li>
+          <li><strong>Data-recording time cut 20%</strong>, removing duplicated manual entry from the workflow.</li>
+          <li>The simulator became the <strong>team's standard tool</strong> — adopted by choice, not mandate.</li>
+          <li>The accompanying <strong>AI handbook institutionalized the method</strong>, making this a repeatable capability rather than a one-off project.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><span class="num">2 hrs → sec</span><span class="lab">Load-plan turnaround</span></div>
+      <div class="metric"><span class="num">+12%</span><span class="lab">Container space utilization</span></div>
+      <div class="metric"><span class="num">−20%</span><span class="lab">Data-recording time</span></div>
+      <div class="metric"><span class="num">Standard</span><span class="lab">Now the team's default tool</span></div>
+    </div>
+
+    <!-- ▼▼ REPLACE: screenshot of the simulator / a loading plan output.
+         Swap the inner <div class="imgbox">…</div> content for:
+         <div class="imgbox"><img src="images/simulator.png" alt="Container-loading simulator output"></div>  ▼▼ -->
+    <figure class="figure">
+      <div class="imgbox">
+        <span class="icon">▣</span>
+        <span class="t">Add image: container-loading simulator</span>
+        <span class="s">A screenshot of the tool interface, a sample loading plan, or a before/after diagram of container space utilization works well here.</span>
+      </div>
+      <figcaption>Figure 1 — [Add your caption: what the image shows and what a viewer should notice.]</figcaption>
+    </figure>
+
+    <p class="divider-label">The Second Act — Extending the Legacy</p>
+
+    <div class="case-head">
+      <div>
+        <h3>RAG-Based Internal AI Knowledge Base</h3>
+        <p class="case-meta">Vectornate USA · Product Development · Retrieval-Augmented Generation</p>
+      </div>
+      <span class="badge">Companion Build</span>
+    </div>
+
+    <div class="prta">
+      <div class="block">
+        <h4>The Problem</h4>
+        <p>
+          The simulator solved one bottleneck, but a broader one remained: product specs, supplier documentation,
+          and internal know-how were scattered across files and inboxes. Finding a single answer meant asking
+          around or searching folder by folder — the same tribal-knowledge failure mode, in a different form.
+        </p>
+      </div>
+      <div class="block">
+        <h4>My Actions &amp; The Impact</h4>
+        <p>
+          I built an internal knowledge base using <strong>retrieval-augmented generation (RAG)</strong>, indexing
+          company documentation so colleagues could ask a question in plain language and get a grounded, sourced
+          answer instead of a folder path.
+        </p>
+        <p>
+          The result was a <strong>substantial reduction in search time</strong> and a single point of truth for
+          product information — reinforcing the same principle as the simulator: convert knowledge that lives in
+          people into a system the whole team can use.
+        </p>
+      </div>
+    </div>
+
+    <!-- ▼▼ REPLACE: screenshot / architecture diagram of the RAG knowledge base ▼▼ -->
+    <figure class="figure">
+      <div class="imgbox short">
+        <span class="icon">▣</span>
+        <span class="t">Add image: RAG knowledge base</span>
+        <span class="s">An architecture diagram (documents → embeddings → retrieval → answer) or a screenshot of a query and its sourced response.</span>
+      </div>
+      <figcaption>Figure 2 — [Add your caption.]</figcaption>
+    </figure>
+
+    <p class="divider-label">Supporting Work at Vectornate USA</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Competitive Analysis &amp; SKU Pricing</h3>
+        <p>Weekly market intelligence translated into pricing action.</p>
+        <ul>
+          <li>Tracked <strong>10 competitors</strong> weekly to inform product strategy</li>
+          <li>Surfaced <strong>4 growth opportunities</strong> and <strong>2 new product concepts</strong></li>
+          <li>Modeled pricing across <strong>32 SKUs</strong></li>
+          <li>Informed a <strong>5% price adjustment</strong> that lifted gross margin <strong>3 points</strong></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Robotics Expansion Research</h3>
+        <p>Groundwork for the company's move into a new product category.</p>
+        <ul>
+          <li>Benchmarked open-weight models — <strong>Gemma, Qwen, Llama</strong></li>
+          <li>Assessed candidate chip boards on <strong>specification, compute, and cost</strong></li>
+          <li>Engaged <strong>8 robotics manufacturers</strong> to test feasibility and sourcing</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>AI Enablement &amp; Documentation</h3>
+        <p>Making the capability outlast the internship.</p>
+        <ul>
+          <li>Authored an <strong>internal AI handbook</strong> for the team</li>
+          <li>Standardized prompting and validation practices</li>
+          <li>Trained colleagues on both the simulator and the knowledge base</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 2 ================= -->
+<section id="stories" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Section Two</p>
+    <h2>Behavioral Agility &amp; Resilience Story Bank</h2>
+    <p class="section-intro">
+      Five interview-ready anecdotes in STAR format, each drawn from my Product Development internship at
+      Vectornate USA and framed through a course concept — evidence over adjectives.
+    </p>
+
+    <!-- STORY 1 -->
+    <article class="star">
+      <div class="star-head">
+        <p class="q">"What is your greatest strength?"</p>
+        <span class="fw">Drucker · Feedback Analysis</span>
+      </div>
+      <div class="star-body">
+        <div class="star-row"><span class="k">Situation</span><p class="v">When I joined Vectornate as a Product Development intern, I expected my value to come from analytical horsepower — the modeling and benchmarking work I'd been trained for at Columbia and Penn State. I wrote down that expectation early, in the spirit of Drucker's feedback analysis: predict the outcome, then compare it against what actually happens.</p></div>
+        <div class="star-row"><span class="k">Task</span><p class="v">Over several months I tracked which of my contributions the team actually returned to and relied on, rather than which ones I personally found most sophisticated.</p></div>
+        <div class="star-row"><span class="k">Action</span><p class="v">I compared my prediction with the evidence. My most technically demanding analysis was read once and filed. What the team came back to, week after week, was the container-loading simulator and the AI handbook — the work where I had translated a complex method into something a non-specialist could operate without me in the room. I deliberately shifted my effort toward that translation layer: simplifying outputs, writing usable documentation, and sitting with colleagues while they ran the tools themselves.</p></div>
+        <div class="star-row result"><span class="k">Result</span><p class="v">The evidence corrected my self-assessment. My strength is not analysis alone — it is <strong>turning analysis into a system other people will actually adopt</strong>. The simulator became the team's standard tool and the handbook became onboarding material, both because they were built to be used, not admired. I now apply feedback analysis deliberately: I write down the expected outcome before a project, then hold my assumptions against the record.</p></div>
+      </div>
+    </article>
+
+    <!-- STORY 2 -->
+    <article class="star">
+      <div class="star-head">
+        <p class="q">"Describe a time you dealt with conflict."</p>
+        <span class="fw">DiSCflex · Style Flexing</span>
+      </div>
+      <div class="star-body">
+        <div class="star-row"><span class="k">Situation</span><p class="v">The container-loading process I was automating belonged to colleagues who had run it manually for a long time and had good reason to trust their own judgment. When I first presented the simulator, the response was skeptical — an AI tool proposing to replace two hours of experienced human decision-making reads as a risk, not a gift.</p></div>
+        <div class="star-row"><span class="k">Task</span><p class="v">I needed the tool adopted voluntarily. A simulator nobody trusts is worth nothing, no matter how good its output.</p></div>
+        <div class="star-row"><span class="k">Action</span><p class="v">Reading the situation through DiSCflex, I recognized that I had been communicating in my own preferred style — fast, conceptual, focused on the upside — to colleagues whose style prioritized accuracy, stability, and proof. So I flexed. I stopped pitching and started asking: I had them walk me through their process and the exceptions they applied from memory, which surfaced constraints I had missed. I then re-ran the simulator against historical loads so they could check it against outcomes they already knew, and I framed the tool as support for their judgment rather than a replacement for it. I changed my pace, led with evidence instead of possibility, and let them set the rollout timing.</p></div>
+        <div class="star-row result"><span class="k">Result</span><p class="v">Skepticism turned into ownership. The team adopted the simulator as their <strong>standard tool by choice</strong>, and their exception knowledge made the output materially better than my first version — contributing directly to the <strong>12% space-utilization gain</strong>. The lesson stuck: resistance is usually a signal about communication style, not about the merits of the idea.</p></div>
+      </div>
+    </article>
+
+    <!-- STORY 3 -->
+    <article class="star">
+      <div class="star-head">
+        <p class="q">"How do you handle a fast-paced environment?"</p>
+        <span class="fw">VUCA Leadership · GRIT</span>
+      </div>
+      <div class="star-body">
+        <div class="star-row"><span class="k">Situation</span><p class="v">Vectornate decided to explore expansion into robotics — a category the company had not operated in before. There was no existing playbook, no internal expertise to inherit, and a landscape of open-weight models and hardware that changes month to month. It was a textbook VUCA problem: volatile technology, uncertain requirements, complex trade-offs, ambiguous success criteria.</p></div>
+        <div class="star-row"><span class="k">Task</span><p class="v">As the Product Development intern on the effort, I had to produce a defensible recommendation on which models and chip boards were viable, and which manufacturers were worth engaging — while the target specification was still being defined.</p></div>
+        <div class="star-row"><span class="k">Action</span><p class="v">Rather than wait for certainty that was not coming, I imposed structure on the ambiguity. I benchmarked <strong>Gemma, Qwen, and Llama</strong> on a consistent set of criteria so the comparison would hold even as requirements shifted, and evaluated candidate chip boards on specification, compute, and cost — deliberately choosing dimensions that would stay relevant under multiple possible product directions. Several early candidates failed on the compute-versus-cost trade-off, so I reset the evaluation criteria and ran it again. In parallel I engaged <strong>8 robotics manufacturers</strong> directly, because supplier reality is the fastest correction to desk research. I re-ran the analysis each time new constraints appeared instead of defending the earlier version.</p></div>
+        <div class="star-row result"><span class="k">Result</span><p class="v">The work produced a structured evaluation the team could act on and a live set of manufacturer relationships where none had existed. More durably, it taught me how I operate under volatility: <strong>Growth</strong> — I learned an unfamiliar hardware domain from zero; <strong>Resilience</strong> — I treated dead-end candidates as information, not failure; <strong>Initiative</strong> — I contacted manufacturers rather than waiting for direction; <strong>Tenacity</strong> — I kept re-running the analysis until the recommendation held up. In fast-paced environments I don't wait for clarity; I build the framework that produces it.</p></div>
+      </div>
+    </article>
+
+    <!-- STORY 4 -->
+    <article class="star">
+      <div class="star-head">
+        <p class="q">"How do you make difficult decisions?"</p>
+        <span class="fw">Christensen · How Will You Measure Your Life?</span>
+      </div>
+      <div class="star-body">
+        <div class="star-row"><span class="k">Situation</span><p class="v">My weekly competitive analysis and SKU-level pricing model pointed toward a price adjustment across the portfolio. Pricing recommendations are uncomfortable to deliver: the analysis is mine, but the consequences land on customer relationships and on colleagues who have to defend the change.</p></div>
+        <div class="star-row"><span class="k">Task</span><p class="v">I had to decide what to actually recommend — and how much to caveat it — knowing that an intern's confident number can move a real decision.</p></div>
+        <div class="star-row"><span class="k">Action</span><p class="v">Christensen's argument that integrity is not situational — that "100% of the time is easier than 98%" — shaped how I handled it. It would have been easier to present only the favorable scenario, or to soften the recommendation so I couldn't be blamed for it. Instead I modeled pricing across all <strong>32 SKUs</strong>, showed where the analysis was strong and where the data was thin, and stated plainly which assumptions the conclusion depended on. I recommended the adjustment and named the risk that came with it, rather than hedging to protect myself.</p></div>
+        <div class="star-row result"><span class="k">Result</span><p class="v">The analysis informed a <strong>5% price adjustment that improved gross margin by 3 points</strong>. The outcome mattered, but the decision rule matters more to me: I make difficult calls by being explicit about what the evidence does and does not support, and by refusing to shade a recommendation for my own comfort. That standard is the one I intend to carry into every role — not one I apply when it happens to be convenient.</p></div>
+      </div>
+    </article>
+
+    <!-- STORY 5 -->
+    <article class="star">
+      <div class="star-head">
+        <p class="q">"Where do you see yourself in 5 years?"</p>
+        <span class="fw">Mastery &amp; Freedom · Next Career Steps</span>
+      </div>
+      <div class="star-body">
+        <div class="star-row"><span class="k">Situation</span><p class="v">My path has been deliberately cumulative: a B.S. in Supply Chain Management from Penn State, an M.S. in Applied Analytics at Columbia, and a Product Development internship at Vectornate where I applied AI to real operating problems.</p></div>
+        <div class="star-row"><span class="k">Task</span><p class="v">The question is not which title I want, but which capability I want to own well enough that the title follows.</p></div>
+        <div class="star-row"><span class="k">Action</span><p class="v">I'm pursuing mastery at a specific intersection: <strong>operational and product data, applied AI systems, and the judgment to decide what should actually be built.</strong> Concretely, that means deepening three skills — designing AI systems that survive contact with real users (the simulator and the RAG knowledge base were first attempts), quantifying business impact rigorously enough to defend a pricing or product decision, and communicating both to non-technical stakeholders well enough that they adopt the result.</p></div>
+        <div class="star-row result"><span class="k">Result</span><p class="v">In five years I expect to be leading analytics or product work in a U.S. company where those three skills sit in one role — building tools that outlast my tenure, as the simulator and handbook did at Vectornate. Mastery is the goal because it is what produces freedom: the deeper the capability, the more say I have in which problems are worth solving.</p></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= SECTION 3 ================= -->
+<section id="plan">
+  <div class="wrap">
+    <p class="eyebrow">Section Three</p>
+    <h2>Strategic One-Year Career Plan</h2>
+    <p class="section-intro">
+      Careers are not planned in a straight line; they are discovered through experiments. Following Koloc's model,
+      the next twelve months are structured as three deliberate experiments — each with a hypothesis, defined
+      actions, and a signal that tells me whether it worked.
+    </p>
+
+    <!-- ▼▼ OPTIONAL: replace this timeline with your own infographic if you design one in Canva.
+         <div class="figure"><img src="images/career-plan.png" alt="One-year career plan infographic"></div>  ▼▼ -->
+
+    <div class="timeline">
+
+      <div class="tl-item">
+        <div class="tl-when">Experiment 01<br>Aug – Dec 2026</div>
+        <div class="tl-what">
+          <h3>Deepen &amp; Convert</h3>
+          <p class="tl-hyp">Hypothesis: If I ship one more durable AI system at Vectornate, I convert the internship into a full-time U.S. offer and prove the capability is repeatable, not a one-off.</p>
+          <ul>
+            <li>Complete the M.S. in Applied Analytics at Columbia (December 2026)</li>
+            <li>Extend the RAG knowledge base and simulator into a documented internal AI toolkit</li>
+            <li>Quantify the business impact of each tool in dollar terms, not just percentages</li>
+            <li>Convert the internship into a full-time role, or secure a strong reference and a portfolio-ready case study</li>
+          </ul>
+          <p class="tl-metric"><strong>Signal it worked:</strong> a full-time offer or advanced-stage U.S. interviews, plus a third shipped tool with measured impact.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-when">Experiment 02<br>Jan – Jun 2027</div>
+        <div class="tl-what">
+          <h3>Test the Applied-AI Product Hypothesis</h3>
+          <p class="tl-hyp">Hypothesis: My strongest fit is where analytics meets product decisions — so I should test whether the market values that combination before specializing further.</p>
+          <ul>
+            <li>Publish two portfolio projects applying LLMs and RAG to supply-chain or medtech operations</li>
+            <li>Interview across all four target tracks — data analyst/scientist, product/business analyst, AI product, and supply-chain analytics — and let response rates, not preference, reveal the fit</li>
+            <li>Build a U.S. network of 20+ practitioners in applied-AI and analytics roles</li>
+            <li>Track which interview conversations energize me and which drain me, as evidence about the work itself</li>
+          </ul>
+          <p class="tl-metric"><strong>Signal it worked:</strong> a clear pattern in which track produces the most traction, backed by real interview data rather than assumption.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-when">Experiment 03<br>Jul – Dec 2027</div>
+        <div class="tl-what">
+          <h3>Commit &amp; Build Depth</h3>
+          <p class="tl-hyp">Hypothesis: Once the evidence points to one track, depth beats breadth — a credential plus a role where analytics and product ownership sit together will compound fastest.</p>
+          <ul>
+            <li>Earn one technical credential aligned to the winning track — cloud/data engineering, ML, or supply-chain certification</li>
+            <li>Land a full-time U.S. role in that track and negotiate for scope, not just title</li>
+            <li>Set a 90-day plan to ship one measurable system in the first quarter, repeating the Vectornate pattern</li>
+            <li>Re-run Drucker's feedback analysis at the six-month mark to check the choice against evidence</li>
+          </ul>
+          <p class="tl-metric"><strong>Signal it worked:</strong> employed in a U.S. role that combines analysis and product decisions, with one shipped system others rely on.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <h3 style="margin-bottom:14px;">Where I Belong <span style="font-size:14px;font-weight:400;color:var(--muted);font-family:var(--sans);">— Drucker's question of environment, not just role</span></h3>
+
+    <div class="belong">
+      <div class="block">
+        <h4>Environments Where I Perform Best</h4>
+        <ul class="clean">
+          <li><strong>Lean teams with real ownership.</strong> At Vectornate I was able to identify a problem, build the tool, and drive its adoption — the full arc. I do my best work where the distance between noticing a problem and fixing it is short.</li>
+          <li><strong>Companies scaling into AI, not already saturated by it.</strong> My advantage is being early and practical — introducing AI where none exists yet and making it stick.</li>
+          <li><strong>Operationally grounded businesses.</strong> Physical products, supply chains, and healthcare — domains where analysis has consequences you can measure in cost, time, and utilization.</li>
+          <li><strong>Cultures that value adoption over sophistication.</strong> I measure my work by whether people keep using it after I stop presenting it.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h4>Target Roles &amp; Market</h4>
+        <p style="font-size:15px;color:var(--muted);">Seeking full-time roles in the United States, across four converging tracks:</p>
+        <div class="tagrow">
+          <span class="tag">Data Analyst / Data Scientist</span>
+          <span class="tag">Product / Business Analyst</span>
+          <span class="tag">AI &amp; Product Management</span>
+          <span class="tag">Supply Chain / Operations Analytics</span>
+        </div>
+        <p style="margin-top:16px;font-size:15px;">
+          These are not four separate ambitions but four entry points into the same capability: using data and
+          applied AI to decide what gets built and to prove it worked. My background — supply chain fundamentals,
+          applied analytics training, and shipped AI tooling — sits at their intersection.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Fei (Freya) Long · Professional E-Portfolio</span>
+    <span><a href="mailto:freyalong317@gmail.com">freyalong317@gmail.com</a> · <a href="https://www.linkedin.com/in/fei-long-11605b1b0" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+
+<script>
+  // Highlight the nav link for the section currently in view.
+  (function(){
+    var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));
+    var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+    function sync(){
+      var y = window.scrollY + 120, current = 0;
+      sections.forEach(function(s, i){ if (s && s.offsetTop <= y) current = i; });
+      links.forEach(function(a, i){ a.classList.toggle('active', i === current); });
+    }
+    window.addEventListener('scroll', sync, {passive:true});
+    window.addEventListener('resize', sync);
+    sync();
+  })();
+</script>
+
+</body>
+</html>
